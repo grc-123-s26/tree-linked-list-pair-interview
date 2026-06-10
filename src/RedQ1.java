@@ -24,7 +24,10 @@ public class RedQ1 {
                 grab that num
                 add them all together
                 */
+               sum += current.data;
             }
+            n++;
+            current = current.next;
         }
 
         return sum;
