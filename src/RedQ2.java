@@ -30,4 +30,35 @@ public class RedQ2 {
     public static String biggerAverage(ListNode head, TreeNode root) {
         return null;
     }
+
+    public static double findListAverage(ListNode head) {
+        double average = 0;
+        int length = 0; 
+
+        ListNode current = head; 
+        // Iterate through the list
+        while (current != null) {
+            average += current.data; 
+            length++; 
+
+            current = current.next; 
+        }
+
+        return average / length; 
+    }
+
+    public static int findTreeSum(TreeNode root) {
+        if (root == null) return 0; 
+
+        int left = findTreeSum(root.left); 
+        int right = findTreeSum(root.right); 
+
+        return left + right + root.data; 
+    }
+
+    public static int findTreeSize(TreeNode root) {
+        if (root == null) return 0; 
+
+        int left = 
+    }
 }
